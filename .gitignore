@@ -1,0 +1,40 @@
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Django migrations
+*/migrations/*.pyc
+*/migrations/*.py
+*/migrations/__pycache__/
+
+# Database
+*.sqlite3
+db.sqlite3
+
+# Environment variables
+.env
+
+# Virtual environment
+venv/
+pyvenv.cfg
+
+# IDE files
+.vscode/
+.idea/
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Byte-compiled / compiled / wheel files
+*.egg
+*.egg-info/
+dist/
+build/
+*.so
+*.dylib
+
+# Python package metadata
+*.egg-info
